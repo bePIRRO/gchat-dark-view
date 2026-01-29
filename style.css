@@ -1,0 +1,13 @@
+/* Invert the whole page colors and rotate hue to keep colors somewhat natural */
+html {
+  filter: invert(0.9) hue-rotate(180deg) !important;
+}
+
+/* Re-invert media (images, videos) so they don't look like negatives */
+img,
+video,
+svg,
+div[role="img"],
+div[style*="image"] {
+  filter: invert(0.9) hue-rotate(180deg) !important;
+}
