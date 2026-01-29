@@ -5,7 +5,8 @@
     "description": "Toggles a dark mode filter on Google Chat.",
     "permissions": [
         "activeTab",
-        "scripting"
+        "scripting",
+        "storage"
     ],
     "action": {
         "default_title": "Toggle Dark Mode"
